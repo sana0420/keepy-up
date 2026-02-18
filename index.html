@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canvas Game</title>
+</head>
+
+<body>
+  <div id="game-container">
+    <!-- Blur Layer -->
+    <div id="ui-blur" class="ui-overlay">
+      <div class="blur-veil"></div>
+    </div>
+
+    <!-- Menu UI -->
+    <div id="ui-menu" class="ui-overlay menu-active">
+      <div class="menu-content">
+        <div class="rings-container">
+          <div class="ring ring-outer"></div>
+          <div class="ring ring-middle"></div>
+          <div class="ring ring-inner"></div>
+        </div>
+        <h1 class="logo-text">KEEPY<br><span class="yellow-text">UP</span></h1>
+        <p class="tap-to-start">TAP TO START</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- HUD UI -->
+  <div id="ui-hud" class="ui-overlay hidden">
+    <div class="score-display">0</div>
+  </div>
+
+  <!-- Game Over UI -->
+  <div id="ui-gameover" class="ui-overlay hidden">
+    <div class="gameover-center">
+      <div class="score-ring">
+        <div class="score-number" id="current-score">0</div>
+      </div>
+      <h2 class="gameover-text">GAME<br>OVER</h2>
+      <div class="best-score">BEST: <span id="high-score">0</span></div>
+    </div>
+  </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
